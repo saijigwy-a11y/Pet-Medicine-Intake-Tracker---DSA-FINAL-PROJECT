@@ -1,0 +1,15 @@
+PET
+Pengui
+1 Year Old
+END
+SCHEDULE
+Pengui
+Antibiotics
+Twice a day
+END
+INTAKE
+Pengui
+Antibiotics
+2026-05-16 09:18 PM
+Gwy
+END
